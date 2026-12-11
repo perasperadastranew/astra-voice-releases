@@ -1,0 +1,14 @@
+{
+  "version": "0.10.6",
+  "pub_date": "2026-12-11T14:46:11.879065+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQVVpVDFTakRWMGlBbEhIY0F2djdLclNTYy8yaGI0TlJpbEJ3ck1IUmYvR3A1ejJOUFowVWNHa1Rwb0lrNXNjVmZrdFZ6UkxkNklRNTZCdkxmWnNobEVMRmdETWNwaFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDAwMzYzCWZpbGU6QXN0cmEtVm9pY2UtMC4xMC42LXdpbmRvd3MteDY0LXNldHVwLmV4ZQpKNGZ6SGhJVG9VcS9WL1ZhRFd4NnNqREdlN0dDcVpUSnA5NlM5aHZsczUvSjlhbGdnTWY3emJFR2duT2ozSGlkRkQyRmVCVzVxcGhxY2paRjlpV1pCQT09Cg==",
+      "url": "https://github.com/perasperadastranew/astra-voice-releases/releases/download/windows-v0.10.6/Astra-Voice-0.10.6-windows-x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQVVpVDFTakRWMGlBbEhIY0F2djdLclNTYy8yaGI0TlJpbEJ3ck1IUmYvR3A1ejJOUFowVWNHa1Rwb0lrNXNjVmZrdFZ6UkxkNklRNTZCdkxmWnNobEVMRmdETWNwaFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDAwMzYzCWZpbGU6QXN0cmEtVm9pY2UtMC4xMC42LXdpbmRvd3MteDY0LXNldHVwLmV4ZQpKNGZ6SGhJVG9VcS9WL1ZhRFd4NnNqREdlN0dDcVpUSnA5NlM5aHZsczUvSjlhbGdnTWY3emJFR2duT2ozSGlkRkQyRmVCVzVxcGhxY2paRjlpV1pCQT09Cg==",
+      "url": "https://github.com/perasperadastranew/astra-voice-releases/releases/download/windows-v0.10.6/Astra-Voice-0.10.6-windows-x64-setup.exe"
+    }
+  }
+}
